@@ -1,0 +1,215 @@
+/* ============================================================
+   Empathetic Checkout Copilot – Styles
+   ============================================================ */
+
+/* ---- Layout ---- */
+.checkout-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 100%);
+  padding: 2rem;
+}
+
+.checkout-card {
+  background: #ffffff;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  padding: 2.5rem 3rem;
+  max-width: 440px;
+  width: 100%;
+  color: #1a202c;
+}
+
+/* ---- Header ---- */
+.checkout-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.checkout-subtitle {
+  color: #718096;
+  margin: 0 0 1.75rem;
+  font-size: 0.95rem;
+}
+
+/* ---- Plan Toggle ---- */
+.plan-toggle {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.plan-btn {
+  flex: 1;
+  padding: 0.6rem 0;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  background: #f7fafc;
+  color: #4a5568;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.plan-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.plan-btn--active {
+  border-color: #667eea;
+  background: #667eea;
+  color: #ffffff;
+}
+
+.plan-badge {
+  display: inline-block;
+  background: #c6f6d5;
+  color: #276749;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
+/* ---- Pricing ---- */
+.pricing-display {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #2d3748;
+}
+
+.price-period {
+  font-size: 1rem;
+  color: #718096;
+}
+
+.price-note {
+  font-size: 0.8rem;
+  color: #a0aec0;
+  margin-left: 0.25rem;
+}
+
+/* ---- Features ---- */
+.features-list {
+  margin-bottom: 1.75rem;
+}
+
+.feature-item {
+  padding: 0.35rem 0;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+/* ---- Pay Button ---- */
+.pay-btn {
+  width: 100%;
+  padding: 0.85rem;
+  background: #2d3748;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.pay-btn:hover {
+  background: #1a202c;
+}
+
+/* ---- Error Banner ---- */
+.error-banner {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* ---- FAQ Link ---- */
+.faq-link {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.faq-link a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.faq-link a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   Proactive Copilot Bubble
+   ============================================================ */
+.copilot-bubble {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.45);
+  width: 20rem;
+  animation: slideIn 0.35s ease;
+  z-index: 9999;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(1rem); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.copilot-header {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.copilot-message {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.copilot-debug {
+  font-size: 0.725rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0.75rem;
+}
+
+.copilot-dismiss {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.copilot-dismiss:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
